@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdullah Hussain - Front-End Developer</title>
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts for a modern, sophisticated look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Section with Navigation -->
+    <header class="header">
+        <nav class="navbar">
+            <!-- Updated logo with a professional code icon only -->
+            <a href="#" class="nav-logo"><i class="fas fa-code"></i></a>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+                <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title" data-aos="fade-up" data-aos-duration="1000">Abdullah Hussain</h1>
+            <p class="hero-subtitle" data-aos="fade-up" data-aos-duration="1200">I'm a <span class="highlight">Front-End Web Developer</span> who crafts modern, responsive websites.</p>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">About Me</h2>
+            <div class="about-content" data-aos="fade-up" data-aos-delay="200">
+                <div class="about-text">
+                    <p>I build responsive and modern websites using HTML, CSS, and JavaScript. Whether you need a portfolio, business site, or landing page, I’m here to help.</p>
+                    <p>My goal is to create clean, functional, and user-friendly digital experiences that not only look great but also effectively solve problems for businesses and their clients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section" id="projects">
+        <div class="container">
+            <h2 class="section-title" data-aos="fade-up">Projects</h2>
+            <div class="projects-grid">
+                <!-- Project 1 -->
+                <div class="project-card" data-aos="fade-up">
+                    <img src="https://placehold.co/600x400/DDE0E3/2c3e50?text=Tuition+Center+Site" alt="Tuition Center Site preview">
+                    <div class="project-info">
+                        <h3>Project 1: Tuition Center Site</h3>
+                        <p>A responsive site for a local tuition center, designed to be modern and easy to navigate on all devices.</p>
+                        <a href="#" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+                <!-- Project 2 -->
+                <div class="project-card" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://placehold.co/600x400/DDE0E3/2c3e50?text=Personal+Portfolio" alt="Personal Portfolio preview">
+                    <div class="project-info">
+                        <h3>Project 2: Personal Portfolio</h3>
+                        <p>A clean, modern portfolio design for job seekers, featuring a minimalist aesthetic and a focus on content.</p>
+                        <a href="#" class="project-link">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container" data-aos="zoom-in" data-aos-duration="1000">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="contact-intro">I'm always open to new opportunities and collaborations. Fill out the form below to get in touch!</p>
+            <div class="contact-form-container">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button contact-button">Send Message</button>
+                </form>
+            </div>
+            <!-- Social links section updated to remove GitHub and LinkedIn -->
+            <div class="social-links-contact">
+                <a href="mailto:rafiqueabdullah3@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 Abdullah Hussain. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            once: true,
+            duration: 800,
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,442 @@
+/*
+    ======================================
+    CSS for Abdullah Hussain's Enhanced Portfolio
+    ======================================
+    This file provides a sophisticated, professional,
+    and responsive design. It uses a refined color scheme,
+    elegant typography, and subtle animations to create a
+    captivating and memorable brand experience.
+*/
+
+/* --------------------
+   1. Basic Setup & Variables
+   -------------------- */
+   :root {
+    --primary-color: #2c3e50;      /* Dark Slate */
+    --secondary-color: #95a5a6;    /* A light gray for text on dark backgrounds */
+    --background-color-dark: #1e262c; /* A deep, dark gray for the new background */
+    --card-bg-color: #ffffff;      /* White background for cards */
+    --accent-color: #1abc9c;       /* A clean teal for highlights */
+    --text-color-light: #ecf0f1;   /* Very light gray for text on dark backgrounds */
+    --text-color-dark: #34495e;    /* Dark text for body content on light backgrounds */
+    --heading-font: 'Merriweather', serif;
+    --body-font: 'Poppins', sans-serif;
+    --shadow-light: 0 4px 15px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--body-font);
+    line-height: 1.6;
+    /* Updated background to a more dynamic linear gradient */
+    background: linear-gradient(-45deg, #2c3e50, #1e262c, #2c3e50, #1e262c);
+    color: var(--text-color-light);
+    min-height: 100vh;
+    /* Added background animation */
+    background-size: 400% 400%;
+    animation: moveBackground 15s ease infinite;
+}
+
+/* New keyframes for background animation */
+@keyframes moveBackground {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    padding: 120px 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: var(--heading-font);
+    margin-bottom: 20px;
+    color: var(--text-color-light);
+}
+
+.section-title {
+    font-size: 2.8em;
+    font-weight: 700;
+    margin-bottom: 60px;
+    position: relative;
+    display: inline-block;
+    color: var(--text-color-light);
+}
+
+.section-title::after {
+    content: '';
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent-color);
+    border-radius: 2px;
+}
+
+/* --------------------
+   2. Header & Navigation
+   -------------------- */
+.header {
+    background-color: var(--background-color-dark);
+    padding: 20px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-logo {
+    font-family: var(--heading-font);
+    font-size: 1.8em;
+    font-weight: 700;
+    color: var(--text-color-light);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-logo:hover {
+    color: var(--accent-color);
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+}
+
+.nav-item {
+    margin-left: 35px;
+}
+
+.nav-link {
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+    position: relative;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 3px;
+    bottom: -8px;
+    left: 0;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease-out;
+}
+
+.nav-link:hover {
+    color: var(--accent-color);
+    transform: translateY(-2px);
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* --------------------
+   3. Hero Section
+   -------------------- */
+.hero-section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    text-align: center;
+    padding-top: 80px;
+}
+
+.hero-content {
+    max-width: 800px;
+}
+
+.hero-title {
+    font-size: 4.5em;
+    line-height: 1.2;
+    margin-bottom: 10px;
+    color: var(--text-color-light);
+}
+
+.hero-subtitle {
+    font-size: 1.5em;
+    font-weight: 400;
+    max-width: 600px;
+    margin: 0 auto;
+    color: var(--secondary-color);
+}
+
+.hero-subtitle .highlight {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+/* --------------------
+   4. About Section
+   -------------------- */
+.about-section {
+    background-color: var(--card-bg-color);
+    color: var(--text-color-dark);
+}
+
+.about-section h2 {
+    color: var(--primary-color);
+}
+.about-section .section-title::after {
+    background-color: var(--accent-color);
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.about-text p {
+    font-size: 1.1em;
+    margin-bottom: 25px;
+    color: var(--text-color-dark);
+}
+
+/* --------------------
+   5. Projects Section
+   -------------------- */
+.projects-section {
+    background-color: transparent;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 40px;
+}
+
+.project-card {
+    background-color: #2c3e50; /* A slightly darker card for contrast */
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: left;
+    color: var(--text-color-light);
+}
+
+.project-card h3 {
+    color: var(--text-color-light);
+}
+
+.project-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.project-card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover img {
+    transform: scale(1.05);
+}
+
+.project-info {
+    padding: 30px;
+}
+
+.project-info h3 {
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 1em;
+    color: var(--secondary-color);
+    margin-bottom: 25px;
+}
+
+.project-link {
+    display: inline-block;
+    color: var(--accent-color);
+    text-decoration: none;
+    font-weight: 700;
+    transition: color 0.3s;
+}
+
+.project-link:hover {
+    color: var(--text-color-light);
+}
+
+/* --------------------
+   6. Contact Section
+   -------------------- */
+.contact-section {
+    background-color: var(--primary-color);
+    color: #F8F9FA;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact-section .section-title,
+.contact-section .contact-intro {
+    color: #F8F9FA;
+}
+
+.contact-form-container {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    box-shadow: var(--shadow-hover);
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-family: var(--body-font);
+    font-size: 1em;
+    color: var(--primary-color);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: var(--accent-color);
+    outline: none;
+    box-shadow: 0 0 5px rgba(26, 188, 156, 0.5);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    padding: 18px 40px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #16a085;
+    transform: scale(1.05);
+}
+
+.social-links-contact {
+    margin-top: 30px;
+}
+
+.social-link {
+    color: #F8F9FA;
+    font-size: 2em;
+    margin: 0 15px;
+    transition: color 0.3s;
+}
+
+.social-link:hover {
+    color: var(--accent-color);
+}
+
+/* --------------------
+   7. Footer
+   -------------------- */
+.footer {
+    background-color: var(--background-color-dark);
+    color: #F8F9FA;
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.footer .container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer p {
+    margin: 0;
+}
+
+/* --------------------
+   8. Responsive Design & Animations
+   -------------------- */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-logo {
+        margin-bottom: 20px;
+    }
+
+    .nav-item {
+        margin: 0 15px;
+    }
+
+    .hero-title {
+        font-size: 3em;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2em;
+    }
+
+    .footer .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer p {
+        margin-bottom: 15px;
+    }
+}
